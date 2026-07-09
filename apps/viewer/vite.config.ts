@@ -27,8 +27,8 @@ const config = defineConfig({
     }),
     devtools(),
     tailwindcss(),
-    viteReact(),
     tanstackStart(),
+    viteReact(),
   ],
 });
 
