@@ -37,7 +37,7 @@
     "react-dom": "^19.2.0",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.1.18",
-    "tanstack-router-ga4": "^1.6.0",
+    "tanstack-router-ga4": "^1.6.5",
     "three": "^0.184.0",
     "tslib": "^2.8.1",
     "zod": "^4.3.6"
@@ -46,6 +46,7 @@
     "@tailwindcss/typography": "^0.5.16",
     "@tanstack/devtools-vite": "latest",
     "@tanstack/eslint-config": "latest",
+    "@tanstack/nitro-v2-vite-plugin": "^1.155.2",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.0",
     "@types/node": "^22.10.2",

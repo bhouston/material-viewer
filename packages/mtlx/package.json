@@ -13,8 +13,8 @@
   "dependencies": {
     "@material-viewer/mtlx-core": "workspace:*",
     "type-fest": "^5.1.0",
-    "yargs": "^17.7.2",
-    "yargs-file-commands": "^1.2.2"
+    "yargs": "^18.2.1",
+    "yargs-file-commands": "^2.1.2"
   },
   "devDependencies": {
     "@types/node": "^24",
